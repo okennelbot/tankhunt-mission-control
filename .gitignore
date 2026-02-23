@@ -1,0 +1,27 @@
+# Node modules and build output
+node_modules/
+**/node_modules/
+dist/
+**/.next/
+Fish/web/dist/
+Fish/dist/
+**/coverage/
+
+# IDE and system files
+.DS_Store
+*.log
+.env
+.env.local
+
+# Workspace-specific
+.openclaw/
+memory/
+session-state.md
+SESSION-STATE.md
+skills/
+
+# Vite dev server
+*.local
+
+# Fish site repo
+Fish/
